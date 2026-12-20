@@ -1,0 +1,37 @@
+# Blue Team & SOC Operations
+
+## Learning Objectives
+
+- Understand the role of the Blue Team in protecting organizational infrastructure against cybersecurity threats.
+- Explore how the Security Operations Center (SOC) fits within an organization's cybersecurity structure.
+- Identify the responsibilities, technical skills, and daily activities of a Level 1 SOC Analyst.
+- Understand how security teams collaborate to detect, investigate, and respond to security incidents.
+- Explore career progression and specialization opportunities within defensive cybersecurity.
+
+## Key Areas of Focus
+
+| Domain | Focus Area |
+|---|---|
+| Blue Team | Defensive security and threat prevention |
+| SOC Operations | Continuous monitoring and incident detection |
+| SOC L1 Analyst | Alert triage, initial investigation, and escalation |
+| Team Collaboration | Incident coordination and information sharing |
+| Career Development | Threat hunting, incident response, and security engineering |
+
+## SOC Career Progression
+
+```text
+SOC Analyst L1 – Monitoring & Alert Triage
+        ↓
+SOC Analyst L2 – Incident Investigation
+        ↓
+SOC Analyst L3 – Advanced Threat Analysis
+        ↓
+Specialization Opportunities
+        ├── Threat Hunter
+        ├── Incident Responder
+        ├── Detection Engineer
+        ├── Digital Forensics Analyst
+        ├── Security Engineer
+        └── SOC Manager
+```
